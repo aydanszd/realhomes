@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script defer src="../js/index.js"></script>
+    <script defer src="../js/home.js"></script>
+    <title>Document</title>
+</head>
+<header>
+    <nav class="bg-white">
+        <div class="container mx-auto max-w-7xl grid grid-cols-12 items-center mt-3">
+            <div class="col-span-3 flex items-center gap-0">
+                <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2024/08/logo-fusion.svg"
+                    alt="" class="h-13">
+            </div>
+            <div class="col-span-5">
+                <ul class="hidden md:flex gap-[40px] font-medium text-[20px] font-roboto ml-[-100px] ">
+                    <li><a href="#" class="hover:text-purple-600  ">Home</a></li>
+                    <li><a href="#" class="hover:text-purple-600">Properties</a></li>
+                    <li><a href="#" class="hover:text-purple-600">Pages</a></li>
+                    <li><a href="#" class="hover:text-purple-600">Blog</a></li>
+                    <li><a href="#" class="hover:text-purple-600">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="col-span-4 flex justify-end items-center gap-4">
+                <button
+                    class="group bg-[#793CFB] text-white md:text-[16px] items-center font-roboto font-medium flex gap-2 rounded-[7px] 
+                hover:bg-white transition-colors duration-300 ease-out border border-[#793CFB] py-1.5 md:py-2 px-3 md:px-6">
+                    <i class="ri-phone-fill text-[16px] group-hover:text-[#793CFB]"></i>
+                    <span class="font-bold tracking-wide group-hover:text-[#793CFB]">Book a Tour</span>
+                </button>
+                <button
+                    class="py-1.5 md:py-2 px-4 md:px-6 border border-[#793CFB] text-[#793CFB] text-[14px] md:text-[16px] font-roboto font-medium  rounded-[7px] hover:bg-[#793CFB] hover:text-white transition-colors duration-300 ease-out">
+                    Sign In
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<body>
+    <section class="py-10 w-full flex mt-[60px]">
+
+        <section class="py-10 w-full flex mt-[-40px] px-10 gap-10 ml-[290px] relative">
+
+            <div class="flex-1 flex flex-col justify-center gap-6 relative">
+
+                <h2 class="text-4xl font-medium text-gray-800 leading-snug text-[42px] font-[Lora]">
+                    Exploring Unique <br />
+                    <span class=" font-medium text-[#793CFB] text-[68px] font-[Lora]">Homes In Market</span>
+                </h2>
+
+                <div class="absolute top-[230px] w-[650px] flex flex-col z-10">
+
+                    <div class="flex gap-2 w-[300px] h-[50px] shadow-2xl rounded-t-lg ">
+                        <button
+                            class="px-4 py-2 rounded-t-md text-gray-500 font-medium hover:text-indigo-600">All</button>
+                        <button class="px-4 py-2 rounded-t-md text-gray-500 font-medium hover:text-indigo-600">For
+                            Rent</button>
+                        <button class="px-4 py-2 rounded-t-md text-gray-500 font-medium hover:text-indigo-600">For
+                            Sale</button>
+                    </div>
+
+                    <div class="flex items-center border-t-0 rounded-lg overflow-hidden shadow-2xl mt-[-9px]">
+                        <input type="text" placeholder="Enter an address, neighbourhood, city, or Zip code"
+                            class="flex-1 px-4 py-3 outline-none text-gray-600" />
+                        <button
+                            class="flex items-center gap-2 bg-indigo-50 text-indigo-600 font-medium px-[30px] py-[26px]">
+                            <i class="ri-equalizer-line"></i> Search
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="mt-[290px] grid grid-cols-3 gap-6 text-center">
+                    <div class="flex flex-col items-start">
+                        <img src="https://img.freepik.com/premium-vector/verification-icon_1186366-117792.jpg?w=360"
+                            alt="" class="w-20 h-20 object-contain">
+                        <div class="text-2xl font-bold text-gray-800">40,525+</div>
+                        <p class="text-[14px] font-medium">Premium Properties</p>
+                    </div>
+                    <div class="flex flex-col items-start">
+                        <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtgWi_VNx9Rwwt7krVXuHo8euiFBvgm2hZuCstEKg6ZbBWSTUR"
+                            alt="" class="w-20 h-20 object-contain">
+                        <div class="text-2xl font-bold text-gray-800">35,000+</div>
+                        <p class="text-[14px] font-medium ">Happy Customers</p>
+                    </div>
+                    <div class="flex flex-col items-start">
+                        <img src="https://img.freepik.com/premium-vector/business-icon-outline-gradient_1076610-65454.jpg"
+                            alt="" class="w-20 h-20 object-contain">
+                        <div class="text-2xl font-bold text-gray-800">12,500+</div>
+                        <p class="text-[14px] font-medium">In Business</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper max-w-[650px] mr-[280px] ml-auto relative overflow-hidden list-none p-0 z-0">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide group h-[590px] w-full rounded-[21px] overflow-hidden relative">
+
+                        <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/house-with-pool-background-1-1200x720.jpg"
+                            alt="Slide 1"
+                            class="w-full h-full object-cover rounded-[21px] transition-transform duration-500 group-hover:scale-105">">
+
+                        <div
+                            class="absolute bottom-0 h-[200px] left-0 right-0 bg-black/25 backdrop-blur-md text-white p-5 translate-y-full group-hover:translate-y-0 transition-all duration-400 z-10 flex flex-col gap-2 rounded-[16px]">
+
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-[24px] font-bold mt-[-30px]">Home in Merrick Way</h3>
+                                <p class="text-[24px] font-bold mt-[-30px]">$540,000</p>
+                            </div>
+                            <p class="text-[16px] w-[420px]">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                Sapiente incidunt, eum reiciendis est a qui quos, sequi architecto impedit cum atque
+                                nostrum
+                                molestias</p>
+                            <div class="hovericon flex gap-2 mt-2">
+                                <span
+                                    class="heart bg-white rounded-[4px] h-7 w-7 flex items-center justify-center relative group">
+                                    <i class="ri-heart-fill text-[#793CFB] text-lg"></i>
+                                    <span class="tooltip">Add to favorite</span>
+                                </span>
+
+                                <span
+                                    class="comp bg-white rounded-[4px] h-7 w-7 flex items-center justify-center relative group">
+                                    <i class="ri-links-fill text-[#793CFB] text-lg"></i>
+                                    <span class="tooltip">Add to compare</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="flags">
+                            <span class="star"><i class="ri-star-fill"></i></span>
+                            <span class="fire"><i class="ri-fire-fill"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide group h-[600px] w-full rounded-[21px] overflow-hidden relative">
+
+                        <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/House-12-1200x720.jpg"
+                            alt="Slide 1"
+                            class="w-full h-full object-cover rounded-[21px] transition-transform duration-500 group-hover:scale-105">">
+
+                        <div
+                            class="absolute bottom-0 h-[200px] left-0 right-0 bg-black/25 backdrop-blur-md text-white p-5 translate-y-full group-hover:translate-y-0 transition-all duration-400 z-10 flex flex-col gap-2 rounded-[16px]">
+
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-[24px] font-bold mt-[-30px]">Home in Merrick Way</h3>
+                                <p class="text-[24px] font-bold mt-[-30px]">$540,000</p>
+                            </div>
+                            <p class="text-[16px] w-[420px]">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                Sapiente incidunt, eum reiciendis est a qui quos, sequi architecto impedit cum atque
+                                nostrum
+                                molestias</p>
+                            <div class="hovericon flex gap-2 mt-2">
+
+                                <span
+                                    class="heart bg-white rounded-[4px] h-7 w-7 flex items-center justify-center relative group">
+                                    <i class="ri-heart-fill text-[#793CFB] text-lg"></i>
+                                    <span class="tooltip">Add to favorite</span>
+                                </span>
+
+                                <span
+                                    class="comp bg-white rounded-[4px] h-7 w-7 flex items-center justify-center relative group">
+                                    <i class="ri-links-fill text-[#793CFB] text-lg"></i>
+                                    <span class="tooltip">Add to compare</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="flags">
+                            <span class="star"><i class="ri-star-fill"></i></span>
+                            <span class="fire"><i class="ri-fire-fill"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide group h-[600px] w-full rounded-[21px] overflow-hidden relative">
+
+                        <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2020/06/House-Design.jpg"
+                            alt="Slide 1"
+                            class="w-full h-full object-cover rounded-[21px] transition-transform duration-400 group-hover:scale-105">">
+
+                        <div
+                            class="absolute bottom-0 h-[200px] left-0 right-0 bg-black/25 backdrop-blur-md text-white p-5 translate-y-full group-hover:translate-y-0 transition-all duration-500 z-10 flex flex-col gap-2 rounded-[16px]">
+
+
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-[24px] font-bold mt-[-30px]">Home in Merrick Way</h3>
+                                <p class="text-[24px] font-bold mt-[-30px]">$540,000</p>
+                            </div>
+
+                            <p class="text-[16px] w-[420px]">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                Sapiente incidunt, eum reiciendis est a qui quos, sequi architecto impedit cum atque
+                                nostrum
+                                molestias</p>
+                            <div class="hovericon flex gap-2 mt-2">
+
+                                <span
+                                    class="heart bg-white rounded-[4px] h-7 w-7 flex items-center justify-center relative group">
+                                    <i class="ri-heart-fill text-[#793CFB] text-lg"></i>
+                                    <span class="tooltip">Add to favorite</span>
+                                </span>
+
+
+                                <span
+                                    class="comp bg-white rounded-[4px] h-7 w-7 flex items-center justify-center relative group">
+                                    <i class="ri-links-fill text-[#793CFB] text-lg"></i>
+                                    <span class="tooltip">Add to compare</span>
+                                </span>
+                            </div>
+                        </div>
+
+
+                        <div class="flags">
+                            <span class="star"><i class="ri-star-fill"></i></span>
+                            <span class="fire"><i class="ri-fire-fill"></i></span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide group h-[600px] w-full rounded-[21px] overflow-hidden relative">
+
+
+                        <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/House-13-1200x720.jpg"
+                            alt="Slide 1"
+                            class="w-full h-full object-cover rounded-[21px] transition-transform duration-400 group-hover:scale-105">">
+
+                        <div
+                            class="absolute bottom-0 h-[200px] left-0 right-0 bg-black/25 backdrop-blur-md text-white p-5 translate-y-full group-hover:translate-y-0 transition-all duration-500 z-10 flex flex-col gap-2 rounded-[16px]">
+
+
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-[24px] font-bold mt-[-30px]">Home in Merrick Way</h3>
+                                <p class="text-[24px] font-bold mt-[-30px]">$540,000</p>
+                            </div>
+
+                            <p class="text-[16px] w-[420px]">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                Sapiente incidunt, eum reiciendis est a qui quos, sequi architecto impedit cum atque
+                                nostrum
+                                molestias</p>
+                            <div class="hovericon flex gap-2 mt-2">
+
+                                <span
+                                    class="heart bg-white rounded-[4px] h-7 w-7 flex items-center justify-center relative group">
+                                    <i class="ri-heart-fill text-[#793CFB] text-lg"></i>
+                                    <span class="tooltip">Add to favorite</span>
+                                </span>
+
+
+                                <span
+                                    class="comp bg-white rounded-[4px] h-7 w-7 flex items-center justify-center relative group">
+                                    <i class="ri-links-fill text-[#793CFB] text-lg"></i>
+                                    <span class="tooltip">Add to compare</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="flags">
+                            <span class="star"><i class="ri-star-fill"></i></span>
+                            <span class="fire"><i class="ri-fire-fill"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </section>
+    </section>
+    <div class="text-center mt-[150px] mb-20">
+        <p class="text-[26px] font-light text-[#793CFB] mt-[-50px]">Recent</p>
+        <h2 class="text-3xl md:text-4xl text-gray-800 font-medium">Newly Listed Projects</h2>
+    </div>
+
+    <!-- Tabs -->
+    <div class="flex justify-center gap-4 mb-10 ">
+        <button class="tab-btn px-4 py-2  bg-[#793CFB] rounded-[10px] text-white text-[20px] font-medium "
+            data-tab="all">All</button>
+        <button
+            class="tab-btn px-4 py-2  bg-[#fff] border rounded-[10px] text-black text-[20px] font-medium hover:bg-[#793CFB]">For
+            Rent</button>
+        <button
+            class="tab-btn px-4 py-2  bg-[#fff] border rounded-[10px] text-black text-[20px] font-medium hover:bg-[#793CFB]"
+            data-tab="sale">For
+            Sale</button>
+        <button
+            class="tab-btn px-4 py-2  bg-[#fff] border rounded-[10px] text-black text-[20px] font-medium hover:bg-[#793CFB]"
+            data-tab="apartment">Apartment</button>
+        <button
+            class="tab-btn px-4 py-2  bg-[#fff] border rounded-[10px] text-black text-[20px] font-medium hover:bg-[#793CFB]"
+            data-tab="office">Office</button>
+        <button
+            class="tab-btn px-4 py-2  bg-[#fff] border rounded-[10px] text-black text-[20px] font-medium hover:bg-[#793CFB]"
+            data-tab="shop">Shop</button>
+    </div>
+
+    <!-- Cards -->
+    <div id="cardsContainer" class="grid grid-cols-1 md:grid-cols-3 gap-6 justify-center mx-auto mt-[70px] max-w-7xl">
+
+
+        <!-- Card 1 -->
+        <article class="rounded-xl overflow-hidden bg-white shadow max-w-[400px] h-[550px] relative group">
+            <div class="overflow-hidden">
+                <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/house-with-pool-background-1-680x510.jpg"
+                    alt="Home in Merrick Way"
+                    class="w-full h-[300px] object-cover transition-transform duration-500 ease-in-out hover:scale-110">
+                <div class="badge-group">
+                    <span class="badge badge-star"><i class="ri-star-fill"></i></span>
+                    <span class="badge badge-fire"><i class="ri-fire-fill"></i></span>
+                </div>
+            </div>
+
+            <div class="p-5 space-y-3 mt-[-22px] ml-[-20px]">
+                <h1 class="text-[20px] font-bold">Traditional Food Restaurant</h1>
+                <p class="text-gray-500 text-[14px] flex items-center gap-1 font-roboto">
+                    <i class="ri-map-pin-line text-[#793CFB] text-[16px] mt-[-20px]"></i>
+                    Merrick Way, Miami, FL 33134, USA <br>Added: March 15, 2025
+                </p>
+
+                <div class="flex items-center gap-6 text-black ">
+                    <span class="flex items-center gap-1 text-[14px] font-medium">
+                        <i class="ri-ruler-2-line text-[#793CFB] text-[18px]"></i> 4300 sq ft
+                    </span>
+                </div>
+
+                <div class="flex items-center justify-between mt-3">
+                    <div class="flex items-center gap-2">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-7 h-7 rounded-full"
+                            alt="Agent">
+                        <span class="text-[14px] font-bold text-black">Melissa William</span>
+                    </div>
+                    <span class="text-[#793CFB] text-xl font-bold">$540,000</span>
+                </div>
+            </div>
+
+            <div class="border border-gray-300  flex text-sm overflow-hidden mt-[-23px]">
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-heart-line text-purple-600"></i> Favourite
+                </button>
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-shuffle-line text-purple-600"></i> Compare
+                </button>
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-image-line text-purple-600"></i> Images
+                </button>
+                <button class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black min-w-[80px]">
+                    <i class="ri-play-circle-line text-purple-600"></i> Videos
+                </button>
+            </div>
+        </article>
+
+
+        <!-- Card 2 -->
+        <article class="rounded-xl overflow-hidden bg-white shadow max-w-[400px] h-[550px] relative group">
+            <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/House-12-680x510.jpg"
+                alt="Villa in Coral Gables"
+                class="w-full h-[300px] object-cover transition-transform duration-500 ease-in-out hover:scale-110">
+            <div class="badge-group">
+                <span class="badge badge-star"><i class="ri-star-fill"></i></span>
+                <span class="badge badge-fire"><i class="ri-fire-fill"></i></span>
+            </div>
+            <div class="p-5 space-y-3 mt-[-22px] ml-[-20px]">
+                <h1 class="text-[20px] font-bold">Traditional Food Restaurant</h1>
+                <p class="text-gray-500 text-[14px] flex items-center gap-1 font-roboto">
+                    <i class="ri-map-pin-line text-[#793CFB] text-[16px] mt-[-20px]"></i>
+                    Merrick Way, Miami, FL 33134, USA <br>Added: March 15, 2025
+                </p>
+
+
+                <div class="flex items-center gap-6 text-black ">
+                    <span class="flex items-center gap-1 text-[14px] font-medium"><i
+                            class="ri-ruler-2-line text-[#793CFB] text-[18px]"></i> 4300 sq
+                        ft</span>
+                </div>
+
+                <div class="flex items-center justify-between mt-3">
+                    <div class="flex items-center gap-2">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-7 h-7 rounded-full"
+                            alt="Agent">
+                        <span class="text-[14px] font-bold text-black">Melissa William</span>
+                    </div>
+                    <span class="text-[#793CFB] text-xl font-bold">$540,000</span>
+                </div>
+            </div>
+
+            <div class="border border-gray-300  flex text-sm overflow-hidden mt-[-23px]">
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-heart-line text-purple-600"></i> Favourite
+                </button>
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-shuffle-line text-purple-600"></i> Compare
+                </button>
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-image-line text-purple-600"></i> Images
+                </button>
+                <button class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black min-w-[80px]">
+                    <i class="ri-play-circle-line text-purple-600"></i> Videos
+                </button>
+            </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="rounded-xl overflow-hidden bg-white shadow max-w-[400px] h-[550px] relative group">
+            <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/Property-Listing-11-680x510.jpg"
+                alt="Villa on Hollywood Boulevard"
+                class="w-full h-[300px] object-cover transition-transform duration-500 ease-in-out hover:scale-110">
+            <div class="badge-group">
+                <span class="badge badge-star"><i class="ri-star-fill"></i></span>
+                <span class="badge badge-fire"><i class="ri-fire-fill"></i></span>
+            </div>
+            <div class="p-5 space-y-3 mt-[-22px] ml-[-20px]">
+                <h1 class="text-[20px] font-bold">Traditional Food Restaurant</h1>
+                <p class="text-gray-500 text-[14px] flex items-center gap-1 font-roboto">
+                    <i class="ri-map-pin-line text-[#793CFB] text-[16px] mt-[-20px]"></i>
+                    Merrick Way, Miami, FL 33134, USA <br>Added: March 15, 2025
+                </p>
+
+
+                <div class="flex items-center gap-6 text-black ">
+                    <span class="flex items-center gap-1 text-[14px] font-medium"><i
+                            class="ri-ruler-2-line text-[#793CFB] text-[18px]"></i> 4300 sq
+                        ft</span>
+                </div>
+
+                <div class="flex items-center justify-between mt-3">
+                    <div class="flex items-center gap-2">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-7 h-7 rounded-full"
+                            alt="Agent">
+                        <span class="text-[14px] font-bold text-black">Melissa William</span>
+                    </div>
+                    <span class="text-[#793CFB] text-xl font-bold">$540,000</span>
+                </div>
+            </div>
+
+            <div class="border border-gray-300  flex text-sm overflow-hidden mt-[-23px]">
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-heart-line text-purple-600"></i> Favourite
+                </button>
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-shuffle-line text-purple-600"></i> Compare
+                </button>
+                <button
+                    class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">
+                    <i class="ri-image-line text-purple-600"></i> Images
+                </button>
+                <button class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black min-w-[80px]">
+                    <i class="ri-play-circle-line text-purple-600"></i> Videos
+                </button>
+            </div>
+        </article>
+    </div>
+    <section class="relative py-16 w-full flex mt-[180px] bg-white overflow-hidden">
+        <div class="container mx-auto flex items-center relative z-10">
+            <div class="w-1/3 text-left pr-10 ml-auto mt-[-50px]">
+                <p class="text-indigo-500 text-[26px] font-[Lora] font-medium">Check out</p>
+                <h2 class="text-[74px] font-bold text-gray-800 font-[Lora] leading-[1]">
+                    Featured <br> Properties
+                </h2>
+            </div>
+
+            <div class="w-1/2 ml-[140px]">
+                <div id="propertyCarousel" class="carousel slide relative" data-bs-ride="carousel">
+
+                    <div class="carousel-indicators ml-[-26px] bottom-[-80px]  flex gap-4">
+                        <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="0"
+                            class="active !bg-indigo-500 !w-4 !h-4 !rounded-full border-0" aria-current="true"></button>
+                        <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="1"
+                            class=" !bg-indigo-500 !w-4 !h-4 !rounded-full border-0"></button>
+                        <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="2"
+                            class=" !bg-indigo-500 !w-4 !h-4 !rounded-full border-0"></button>
+                    </div>
+
+                    <div
+                        class="carousel-inner rounded-[24px] shadow-lg w-[700px] h-[586px] ml-[-70px] overflow-hidden group relative">
+                        <div class="carousel-item active relative">
+                            <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/House-13-1200x720.jpg"
+                                class="d-block w-100 h-[586px] object-cover rounded-[24px] transition-transform duration-500 transform group-hover:scale-105"
+                                alt="Property 1">
+
+                            <div class="icon-group">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item relative">
+                            <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2020/06/House-Design.jpg"
+                                class="d-block w-100 h-[586px] object-cover rounded-[24px] transition-transform duration-500 transform group-hover:scale-105"
+                                alt="Property 2">
+
+                            <div class="icon-group">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item relative">
+                            <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/House-12-1200x720.jpg"
+                                class="d-block w-100 h-[586px] object-cover rounded-[24px] transition-transform duration-500 transform group-hover:scale-105"
+                                alt="Property 3">
+
+                            <div class="icon-group">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute top-[196px] left-0 w-full h-[300px] bg-[#EDE9F7] -z-0"></div>
+    </section>
+    <section class="flex justify-end p-10 bg-white mt-[100px]">
+        <div class="max-w-2xl text-right mr-[300px]">
+
+            <h1 class="text-[50px] font-medium font-[Lora] whitespace-nowrap flex justify-start ">
+                Villa on Hollywood Boulevard
+            </h1>
+
+
+            <p
+                class="mt-3 text-gray-600 text-lg flex items-start justify-start text-left max-w-2xl font-roboto text-[24px] font-medium whitespace-nowrap ml-[10px]">
+                The very best waterfont location in Harbor Island complate witdh private <br> dock and amazing water...
+            </p>
+
+
+            <div class="mt-4 flex flex-wrap gap-6 justify-start text-black font-roboto font-medium text-base ml-[16px]">
+                <span class="flex items-center gap-2 ">
+                    <i class="ri-hotel-bed-line text-indigo-500 text-[24px]"></i>
+                    3 Bedrooms
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="ri-water-percent-fill text-indigo-500  text-[24px]"></i>
+                    4 Bathrooms
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="ri-ruler-line text-indigo-500  text-[24px]"></i>
+                    4530 sq ft
+                </span>
+            </div>
+
+
+            <p class="mt-6 text-[30px] font-[Roboto] text-indigo-500 flex justify-start ml-[16px] font-bold">
+                $740,000
+            </p>
+        </div>
+    </section>
+    <section class="max-w-6xl mx-auto px-6 py-12">
+        <div class="text-center mb-8">
+            <p class="text-violet-500 font-medium font-[Lora] tracking-wide text-[24px] mb-[80px]">Properties</p>
+            <h2 class="text-[38px] sm:text-4xl font-serif text-gray-900 mt-[-70px]">For Sale</h2>
+        </div>
+
+        <div class="grid grid-cols-[564px_270px_270px] gap-4 mt-[70px]">
+
+            <div class="h-[360px] overflow-hidden rounded-[8px] shadow-lg relative group">
+                <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/house-with-pool-background-1.jpg"
+                    alt="1 - Böyük sol"
+                    class="w-full h-full object-cover block transform transition-transform duration-500 group-hover:scale-110" />
+                <div class="flags-badge">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-fire-fill"></i>
+                </div>
+                <div
+                    class="absolute top-0 left-0 h-full w-[300px] bg-white/95 -translate-x-full group-hover:translate-x-0 transition-transform duration-500 p-5 flex flex-col justify-between text-left">
+
+                    <div>
+                        <h3 class="text-xl ml-[-6px] font-semibold mb-1">Home in Merrick Way</h3>
+                        <p class="flex items-center text-sm text-gray-500 ml-[-26px]">
+                            <i class="ri-map-pin-line mr-1 text-[20px] text-[#793CFB] mt-[-27px]"></i>
+                            Merrick Way, Miami, FL 33134, USA
+                        </p>
+                        <p class="text-sm text-gray-500 mt-1">Added: March 15, 2025</p>
+
+                        <p class="text-2xl font-bold text-[#793CFB] mt-4">$540,000</p>
+
+                        <div class="flex gap-4 text-gray-700 mt-3 text-sm">
+                            <span class="flex items-center gap-1">
+                                <i class="ri-hotel-bed-line text-lg text-[#793CFB]"></i> 3
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <i class="ri-water-percent-fill text-lg text-[#793CFB]"></i> 3
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <i class="ri-ruler-line text-lg text-[#793CFB]"></i> 4300 sq ft
+                            </span>
+                        </div>
+                    </div>
+                    <div class="mt-6 space-y-2 text-sm text-gray-600 w-full">
+
+                        <!-- 1-ci sıra -->
+                        <div class="flex border rounded-lg overflow-hidden text-[#793CFB]">
+                            <button
+                                class="flex-1 flex items-center justify-center gap-1 py-2 border-r hover:bg-blue-100 transition-colors">
+                                <i class="ri-heart-line"></i> Favourite
+                            </button>
+                            <button
+                                class="flex-1 flex items-center justify-center gap-1 py-2 hover:bg-blue-100 transition-colors">
+                                <i class="ri-shuffle-line"></i> Compare
+                            </button>
+                        </div>
+
+                        <!-- 2-ci sıra -->
+                        <div class="flex border rounded-lg overflow-hidden text-[#793CFB]">
+                            <button
+                                class="flex-1 flex items-center justify-center gap-1 py-2 border-r hover:bg-blue-100 transition-colors">
+                                <i class="ri-image-line"></i> Images
+                            </button>
+                            <button
+                                class="flex-1 flex items-center justify-center gap-1 py-2 hover:bg-blue-100 transition-colors">
+                                <i class="ri-video-line"></i> Videos
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h-[360px] overflow-hidden rounded-[8px] shadow-lg relative group">
+                <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/House-12.jpg"
+                    alt="2 – Yuxarı orta"
+                    class="w-full h-full object-cover block transform transition-transform duration-500 group-hover:scale-110" />
+                <div class="flags-badge">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-fire-fill"></i>
+                </div>
+
+
+                <div
+                    class="absolute bottom-0 left-0 h-[200px] w-full bg-white/95 translate-y-full group-hover:translate-y-0 transition-transform duration-500 p-5 flex flex-col justify-between text-left">
+
+
+                    <div>
+                        <h3 class="text-lg font-semibold mb-1 mt-[-8px]">Villa in Coral Gables</h3>
+                        <p class="flex items-center text-sm text-gray-500 ml-[-16px]">
+                            <i class="ri-map-pin-line text-[#793CFB] text-xl mt-[-26px]"></i>
+                            Coral Gables, FL 33158, USA
+                        </p>
+                        <p class="text-sm text-gray-500 mt-1">Added: March 14, 2025</p>
+
+                        <p class="text-2xl font-bold text-[#793CFB] mt-2">$825,000</p>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="h-[360px] overflow-hidden rounded-[8px] shadow-lg relative group">
+                <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/House-13.jpg"
+                    alt="2 - Yuxari orta"
+                    class="w-full h-full object-cover block transform transition-transform duration-500 group-hover:scale-110" />
+                <div class="flags-badge">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-fire-fill"></i>
+                </div>
+
+                <div
+                    class="absolute bottom-0 left-0 h-[200px] w-full bg-white/95 translate-y-full group-hover:translate-y-0 transition-transform duration-500 p-5 flex flex-col justify-between text-left">
+
+                    <div>
+                        <h3 class="text-lg font-semibold mb-1 mt-[-8px]">Villa in Coral Gables</h3>
+                        <p class="flex items-center text-sm text-gray-500 ml-[-16px]">
+                            <i class="ri-map-pin-line text-[#793CFB] text-xl mt-[-26px]"></i>
+                            Coral Gables, FL 33158, USA
+                        </p>
+                        <p class="text-sm text-gray-500 mt-1">Added: March 14, 2025</p>
+
+                        <p class="text-2xl font-bold text-[#793CFB] mt-2">$825,000</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="grid grid-cols-[268px_268px_564px] gap-4 mt-[2px]">
+
+                <div class="h-[360px] overflow-hidden rounded-[8px] shadow-lg relative group">
+                    <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/House-15.jpg"
+                        alt="2 – Yuxarı orta"
+                        class="w-full h-full object-cover block transform transition-transform duration-500 group-hover:scale-110" />
+                    <div class="flags-badge">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-fire-fill"></i>
+                    </div>
+
+
+                    <div
+                        class="absolute bottom-0 left-0 h-[200px] w-full bg-white/95 translate-y-full group-hover:translate-y-0 transition-transform duration-500 p-5 flex flex-col justify-between text-left">
+
+
+                        <div>
+                            <h3 class="text-lg font-semibold mb-1 mt-[-8px]">Villa in Coral Gables</h3>
+                            <p class="flex items-center text-sm text-gray-500 ml-[-16px]">
+                                <i class="ri-map-pin-line text-[#793CFB] text-xl mt-[-26px]"></i>
+                                Coral Gables, FL 33158, USA
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1">Added: March 14, 2025</p>
+
+                            <p class="text-2xl font-bold text-[#793CFB] mt-2">$825,000</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="h-[360px] overflow-hidden rounded-[8px] shadow-lg relative group">
+                    <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/3d-rendering-house-model-1.jpg"
+                        alt="2 - Yuxari orta"
+                        class="w-full h-full object-cover block transform transition-transform duration-500 group-hover:scale-110" />
+                    <div class="flags-badge">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-fire-fill"></i>
+                    </div>
+
+
+                    <div
+                        class="absolute bottom-0 left-0 h-[200px] w-full bg-white/95 translate-y-full group-hover:translate-y-0 transition-transform duration-500 p-5 flex flex-col justify-between text-left">
+
+
+                        <div>
+                            <h3 class="text-lg font-semibold mb-1 mt-[-8px]">Villa in Coral Gables</h3>
+                            <p class="flex items-center text-sm text-gray-500 ml-[-16px]">
+                                <i class="ri-map-pin-line text-[#793CFB] text-xl mt-[-26px]"></i>
+                                Coral Gables, FL 33158, USA
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1">Added: March 14, 2025</p>
+
+                            <p class="text-2xl font-bold text-[#793CFB] mt-2">$825,000</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="h-[360px] overflow-hidden rounded-[8px] shadow-lg relative group">
+                    <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/06/office-2.jpg"
+                        alt="1 – Böyük sol"
+                        class="w-full h-full object-cover block transform transition-transform duration-500 group-hover:scale-110" />
+                    <div class="flags-badge">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-fire-fill"></i>
+                    </div>
+                    <div
+                        class="absolute top-0 left-0 h-full w-[300px] bg-white/95 -translate-x-full group-hover:translate-x-0 transition-transform duration-500 p-5 flex flex-col justify-between text-left">
+
+                        <div>
+                            <h3 class="text-xl ml-[-6px] font-semibold mb-1">Home in Merrick Way</h3>
+                            <p class="flex items-center text-sm text-gray-500 ml-[-26px]">
+                                <i class="ri-map-pin-line mr-1 text-[20px] text-[#793CFB] mt-[-27px]"></i>
+                                Merrick Way, Miami, FL 33134, USA
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1">Added: March 15, 2025</p>
+
+                            <p class="text-2xl font-bold text-[#793CFB] mt-4">$540,000</p>
+
+                            <div class="flex gap-4 text-gray-700 mt-3 text-sm">
+                                <span class="flex items-center gap-1">
+                                    <i class="ri-hotel-bed-line text-lg text-[#793CFB]"></i> 3
+                                </span>
+                                <span class="flex items-center gap-1">
+                                    <i class="ri-water-percent-fill text-lg text-[#793CFB]"></i> 3
+                                </span>
+                                <span class="flex items-center gap-1">
+                                    <i class="ri-ruler-line text-lg text-[#793CFB]"></i> 4300 sq ft
+                                </span>
+                            </div>
+                        </div>
+                        <div class="mt-6 space-y-2 text-sm text-gray-600 w-full">
+
+                            <div class="flex border rounded-lg overflow-hidden text-[#793CFB]">
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-1 py-2 border-r hover:bg-blue-100 transition-colors">
+                                    <i class="ri-heart-line"></i> Favourite
+                                </button>
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-1 py-2 hover:bg-blue-100 transition-colors">
+                                    <i class="ri-shuffle-line"></i> Compare
+                                </button>
+                            </div>
+
+                            <div class="flex border rounded-lg overflow-hidden text-[#793CFB]">
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-1 py-2 border-r hover:bg-blue-100 transition-colors">
+                                    <i class="ri-image-line"></i> Images
+                                </button>
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-1 py-2 hover:bg-blue-100 transition-colors">
+                                    <i class="ri-video-line"></i> Videos
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+    </section>
+    <section id="agentsContainer" class="py-12 px-6 text-center mt-[60px]">
+        <div class="text-left ml-[340px]">
+            <h2 class="font-[Lora] text-[24px] text-[#793CFB] font-medium">Agents</h2>
+            <h3 class="text-[38px] font-medium mb-8 font-[Lora] leading-[1.7]">Meet Our Agents</h3>
+        </div>
+
+        <div class="flex flex-wrap justify-center max-w-9xl mx-auto">
+
+            <div class="p-4 rounded-lg transition w-[310px]">
+                <div class="overflow-hidden rounded-lg h-[380px]">
+                    <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/05/agent1.jpg"
+                        alt="John David"
+                        class="rounded-lg w-full h-full transform transition duration-500 hover:scale-110">
+                </div>
+                <h4 class="mt-3 font-medium flex items-center justify-center gap-2 text-[20px]">
+                    John David <i class="ri-check-fill text-blue-500 text-2xl"></i>
+                </h4>
+            </div>
+
+            <div class="p-4 rounded-lg transition w-[310px]">
+                <div class="overflow-hidden rounded-lg h-[380px]">
+                    <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/05/agent2.jpg"
+                        alt="Alice Brian"
+                        class="rounded-lg w-full h-full transform transition duration-500 hover:scale-110">
+                </div>
+                <h4 class="mt-3 font-medium flex items-center justify-center gap-2 text-[20px]">
+                    Alice Brian <i class="ri-check-fill text-blue-500 text-2xl"></i>
+                </h4>
+            </div>
+
+            <div class="p-4 rounded-lg transition w-[310px]">
+                <div class="overflow-hidden rounded-lg h-[380px]">
+                    <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/05/agent3.jpg"
+                        alt="Melissa William"
+                        class="rounded-lg w-full h-full transform transition duration-500 hover:scale-110">
+                </div>
+                <h4 class="mt-3 font-medium flex items-center justify-center gap-2 text-[20px]">
+                    Melissa William <i class="ri-check-fill text-blue-500 text-2xl"></i>
+                </h4>
+            </div>
+
+            <div class="p-4 rounded-lg transition w-[310px]">
+                <div class="overflow-hidden rounded-lg h-[380px]">
+                    <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2022/05/agent1.jpg"
+                        alt="Nathan James" class="rounded-lg  h-full transform transition duration-500 hover:scale-110">
+                </div>
+                <h4 class="mt-3 font-medium flex items-center justify-center gap-2 text-[20px]">
+                    Nathan James <i class="ri-check-fill text-blue-500 text-2xl"></i>
+                </h4>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

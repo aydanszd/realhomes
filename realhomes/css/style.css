@@ -1,0 +1,257 @@
+.swiper-slide {
+    position: relative;
+    overflow: hidden;
+    border-radius: 21px;
+}
+
+.swiper-slide .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px;
+    transform: translateY(100%);
+    transition: transform 0.5s;
+    z-index: 10;
+}
+
+.swiper-slide:hover .overlay {
+    transform: translateY(0);
+}
+
+.swiper-pagination {
+    text-align: center;
+    margin-top: -10px;
+    transform: translateY(20px);
+}
+
+.swiper-pagination-bullet {
+    width: 15px;
+    height: 15px;
+    margin-left: 30px;
+    background: #dfdfdf;
+    opacity: 0.7;
+    transform: translateX(180px);
+    border-radius: 50%;
+    transition: all 0.3s;
+    margin: 0 17px !important;
+    position: relative;
+}
+
+.swiper-pagination-bullet-active {
+    background: #793CFB;
+    opacity: 1;
+    box-shadow: 0 0 0 4px rgba(121, 60, 251, 0.5);
+
+}
+
+.flags {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+    opacity: 0;
+    transition: opacity 0.5s;
+    z-index: 20;
+}
+
+.swiper-slide:hover .flags {
+    opacity: 1;
+}
+
+.flags .star,
+.flags .fire {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.flags .star {
+    background-color: green;
+}
+
+.flags .fire {
+    background-color: red;
+}
+
+.hovericon .tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 6px;
+    background: #000;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 8px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.hovericon span.group:hover .tooltip {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-4px);
+}
+
+.badge-group {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.badge {
+    background: #fff;
+    padding: 9px 8px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: all 0.5s ease;
+}
+
+.group:hover .badge {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.badge-star {
+    color: white;
+    background-color: green;
+}
+
+.badge-fire {
+    color: white;
+    background-color: red;
+}
+
+.my-slider {
+    width: 400px;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.my-slider-wrapper {
+    display: flex;
+}
+
+.my-slide {
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+}
+
+.carousel-indicators button {
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.carousel-indicators button.active {
+    background: #793CFB;
+    opacity: 1;
+    box-shadow: 0 0 0 4px rgba(224, 210, 255, 0.5);
+}
+
+.icon-group {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.icon-group {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.icon-group i {
+    color: white;
+    padding: 9px 8px;
+    border-radius: 8px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: all 0.5s ease;
+}
+
+.group:hover .icon-group i {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ri-star-fill {
+    background-color: green;
+    
+}
+
+.ri-fire-fill {
+    background-color: red;
+    
+}
+
+.flags-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.flags-badge i {
+    color: white;
+    padding: 7px 6px;
+    border-radius: 8px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: all 0.5s ease;
+}
+
+.group:hover .flags-badge i {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.flags-badge .ri-star-fill {
+    background-color: green;
+}
+
+.flags-badge .ri-fire-fill {
+    background-color: red;
+}
