@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Sign In — RealHomes</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f0ff 0%, #ede7ff 50%, #f0f4ff 100%);
+            min-height: 100vh;
+        }
+
+        .signin-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .input-field {
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .input-field:focus {
+            border-color: #793CFB;
+            box-shadow: 0 0 0 3px rgba(121, 60, 251, 0.15);
+            outline: none;
+        }
+
+        .btn-submit {
+            background: #793CFB;
+            transition: background 0.3s, transform 0.15s, box-shadow 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: #6028e8;
+            box-shadow: 0 8px 24px rgba(121, 60, 251, 0.35);
+            transform: translateY(-1px);
+        }
+
+        .btn-submit:active {
+            transform: translateY(0);
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: #e5e7eb;
+        }
+
+        .error-msg {
+            display: none;
+            animation: shake 0.4s ease;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%       { transform: translateX(-6px); }
+            40%       { transform: translateX(6px); }
+            60%       { transform: translateX(-4px); }
+            80%       { transform: translateX(4px); }
+        }
+    </style>
+</head>
+
+<body class="font-[Roboto]">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm">
+        <div class="container mx-auto max-w-7xl grid grid-cols-12 items-center py-3 px-4">
+            <div class="col-span-3 flex items-center">
+                <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2024/08/logo-fusion.svg"
+                    alt="RealHomes" class="h-10">
+            </div>
+            <div class="col-span-5">
+                <ul class="hidden md:flex gap-10 font-medium text-[17px]">
+                    <li><a href="index.html" class="hover:text-[#793CFB] transition-colors">Home</a></li>
+                    <li><a href="#" class="hover:text-[#793CFB] transition-colors">Properties</a></li>
+                    <li><a href="#" class="hover:text-[#793CFB] transition-colors">Pages</a></li>
+                    <li><a href="#" class="hover:text-[#793CFB] transition-colors">Blog</a></li>
+                    <li><a href="#" class="hover:text-[#793CFB] transition-colors">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="col-span-4 flex justify-end items-center gap-3">
+                <button
+                    class="group bg-[#793CFB] text-white text-[15px] font-medium flex items-center gap-2 rounded-[7px]
+                    hover:bg-white transition-colors duration-300 border border-[#793CFB] py-2 px-5">
+                    <i class="ri-phone-fill text-[15px] group-hover:text-[#793CFB]"></i>
+                    <span class="font-bold group-hover:text-[#793CFB]">Book a Tour</span>
+                </button>
+                <button
+                    class="py-2 px-5 border border-[#793CFB] text-[#793CFB] text-[15px] font-medium rounded-[7px]
+                    bg-[#793CFB] text-white cursor-default">
+                    Sign In
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sign In Section -->
+    <main class="flex items-center justify-center min-h-[calc(100vh-70px)] py-16 px-4">
+        <div class="w-full max-w-5xl flex rounded-2xl overflow-hidden shadow-2xl signin-card">
+
+            <!-- Left visual panel -->
+            <div class="hidden lg:flex flex-col justify-between w-1/2 bg-[#793CFB] p-12 relative overflow-hidden">
+                <!-- decorative circles -->
+                <div class="absolute -top-20 -left-20 w-72 h-72 bg-white opacity-5 rounded-full"></div>
+                <div class="absolute -bottom-16 -right-16 w-80 h-80 bg-white opacity-5 rounded-full"></div>
+                <div class="absolute top-1/2 left-1/4 w-40 h-40 bg-white opacity-5 rounded-full"></div>
+
+                <div class="relative z-10">
+                    <img src="https://bunny-wp-pullzone-o856rmsjyp.b-cdn.net/wp-content/uploads/sites/13/2024/08/logo-fusion.svg"
+                        alt="RealHomes" class="h-10 brightness-0 invert mb-10">
+                    <h2 class="text-white font-[Lora] text-4xl font-semibold leading-snug">
+                        Find Your <br><span class="font-bold">Dream Home</span>
+                    </h2>
+                    <p class="text-purple-200 mt-4 text-[16px] leading-relaxed">
+                        Sign in to access 40,000+ premium properties and exclusive listings curated just for you.
+                    </p>
+                </div>
+
+                <div class="relative z-10 flex flex-col gap-4">
+                    <div class="flex items-center gap-3 text-white">
+                        <div class="w-9 h-9 rounded-full bg-white bg-opacity-20 flex items-center justify-center">
+                            <i class="ri-building-line text-[18px]"></i>
+                        </div>
+                        <span class="text-[15px]">40,525+ Premium Properties</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-white">
+                        <div class="w-9 h-9 rounded-full bg-white bg-opacity-20 flex items-center justify-center">
+                            <i class="ri-shield-check-line text-[18px]"></i>
+                        </div>
+                        <span class="text-[15px]">Verified Listings Only</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-white">
+                        <div class="w-9 h-9 rounded-full bg-white bg-opacity-20 flex items-center justify-center">
+                            <i class="ri-customer-service-line text-[18px]"></i>
+                        </div>
+                        <span class="text-[15px]">24/7 Expert Support</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right form panel -->
+            <div class="flex-1 flex flex-col justify-center px-10 py-14">
+                <div class="max-w-md w-full mx-auto">
+
+                    <h1 class="text-3xl font-semibold text-gray-800 font-[Lora] mb-1">Welcome back</h1>
+                    <p class="text-gray-500 text-[15px] mb-8">Sign in to your account to continue</p>
+
+                    <!-- Error message -->
+                    <div id="errorMsg" class="error-msg mb-5 flex items-center gap-2 bg-red-50 border border-red-200
+                        text-red-600 text-[14px] rounded-lg px-4 py-3">
+                        <i class="ri-error-warning-line text-[18px]"></i>
+                        <span>Invalid email or password. Please try again.</span>
+                    </div>
+
+                    <!-- Success message -->
+                    <div id="successMsg" class="error-msg mb-5 flex items-center gap-2 bg-green-50 border border-green-200
+                        text-green-600 text-[14px] rounded-lg px-4 py-3">
+                        <i class="ri-checkbox-circle-line text-[18px]"></i>
+                        <span>Sign in successful! Redirecting...</span>
+                    </div>
+
+                    <form id="signinForm" novalidate>
+
+                        <!-- Email -->
+                        <div class="mb-5">
+                            <label for="email" class="block text-[14px] font-medium text-gray-700 mb-1.5">
+                                Email Address
+                            </label>
+                            <div class="relative">
+                                <i class="ri-mail-line absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-[18px]"></i>
+                                <input
+                                    id="email"
+                                    type="email"
+                                    placeholder="you@example.com"
+                                    autocomplete="email"
+                                    class="input-field w-full border border-gray-300 rounded-lg py-3 pl-10 pr-4 text-[15px]
+                                        text-gray-700 placeholder-gray-400 bg-gray-50 focus:bg-white"/>
+                            </div>
+                        </div>
+
+                        <!-- Password -->
+                        <div class="mb-2">
+                            <label for="password" class="block text-[14px] font-medium text-gray-700 mb-1.5">
+                                Password
+                            </label>
+                            <div class="relative">
+                                <i class="ri-lock-line absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-[18px]"></i>
+                                <input
+                                    id="password"
+                                    type="password"
+                                    placeholder="Enter your password"
+                                    autocomplete="current-password"
+                                    class="input-field w-full border border-gray-300 rounded-lg py-3 pl-10 pr-11 text-[15px]
+                                        text-gray-700 placeholder-gray-400 bg-gray-50 focus:bg-white"/>
+                                <button type="button" id="togglePass"
+                                    class="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-[#793CFB] transition-colors">
+                                    <i id="eyeIcon" class="ri-eye-off-line text-[18px]"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-end mb-6">
+                            <a href="#" class="text-[13px] text-[#793CFB] hover:underline">Forgot password?</a>
+                        </div>
+
+                        <!-- Submit -->
+                        <button type="submit"
+                            class="btn-submit w-full text-white font-semibold text-[16px] rounded-lg py-3 flex items-center justify-center gap-2">
+                            <i class="ri-login-circle-line text-[18px]"></i>
+                            Sign In
+                        </button>
+
+                        <!-- Divider -->
+                        <div class="divider flex items-center gap-3 my-6 text-gray-400 text-[13px]">
+                            <span class="whitespace-nowrap">or continue with</span>
+                        </div>
+
+                        <!-- Social buttons -->
+                        <div class="grid grid-cols-2 gap-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 border border-gray-200 rounded-lg py-2.5 text-[14px]
+                                    font-medium text-gray-600 hover:border-[#793CFB] hover:text-[#793CFB] transition-colors">
+                                <i class="ri-google-fill text-[18px]"></i> Google
+                            </button>
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 border border-gray-200 rounded-lg py-2.5 text-[14px]
+                                    font-medium text-gray-600 hover:border-[#793CFB] hover:text-[#793CFB] transition-colors">
+                                <i class="ri-facebook-fill text-[18px]"></i> Facebook
+                            </button>
+                        </div>
+
+                    </form>
+
+                    <p class="text-center text-[14px] text-gray-500 mt-7">
+                        Don't have an account?
+                        <a href="#" class="text-[#793CFB] font-medium hover:underline">Create one</a>
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // Static credentials
+        const STATIC_USER = {
+            email: 'user@realhomes.com',
+            password: 'realhomes123'
+        };
+
+        // Toggle password visibility
+        const togglePass = document.getElementById('togglePass');
+        const passwordInput = document.getElementById('password');
+        const eyeIcon = document.getElementById('eyeIcon');
+
+        togglePass.addEventListener('click', () => {
+            const isHidden = passwordInput.type === 'password';
+            passwordInput.type = isHidden ? 'text' : 'password';
+            eyeIcon.className = isHidden ? 'ri-eye-line text-[18px]' : 'ri-eye-off-line text-[18px]';
+        });
+
+        // Form submit
+        const form = document.getElementById('signinForm');
+        const errorMsg = document.getElementById('errorMsg');
+        const successMsg = document.getElementById('successMsg');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value;
+
+            errorMsg.style.display = 'none';
+            successMsg.style.display = 'none';
+
+            if (email === STATIC_USER.email && password === STATIC_USER.password) {
+                localStorage.setItem('isLoggedIn', 'true');
+                localStorage.setItem('userEmail', email);
+                successMsg.style.display = 'flex';
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 1500);
+            } else {
+                errorMsg.style.display = 'flex';
+                // Shake animation restart
+                errorMsg.style.animation = 'none';
+                errorMsg.offsetHeight; // reflow
+                errorMsg.style.animation = '';
+            }
+        });
+    </script>
+
+</body>
+</html>

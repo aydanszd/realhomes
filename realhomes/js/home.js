@@ -77,7 +77,7 @@ function renderCards() {
                 '</div>' +
                 '</div>' +
                 '<div class="border border-gray-300 flex text-sm overflow-hidden mt-[-22px]">' +
-                '<button class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">' +
+                '<button onclick="addToWishlist(' + i + ')" class="fav-btn flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px] hover:text-[#793CFB] transition-colors">' +
                 '<i class="ri-heart-line text-purple-600"></i> Favourite' +
                 '</button>' +
                 '<button class="flex-1 flex items-center justify-center gap-1 px-2 py-2 text-black border-r border-gray-300 min-w-[80px]">' +
@@ -93,16 +93,110 @@ function renderCards() {
                 '</article>';
         } else if (!card.hasbtn && agentsContainer) {
             agentsContainer.innerHTML +=
-                '<div class="p-4 rounded-lg transition w-[310px]">' +
+                '<div class="p-4 rounded-lg transition w-[310px] relative group" data-card>' +
                 '<div class="overflow-hidden rounded-lg h-[380px]">' +
                 '<img src="' + card.img + '" alt="' + card.title + '" class="rounded-lg w-full h-full transform transition duration-500 hover:scale-110">' +
                 '</div>' +
-                '<h4 class="mt-3 font-medium flex items-center justify-center gap-2 text-[20px]">' +
+                '<button onclick="addStaticToWishlist(this)" class="absolute top-5 right-5 w-9 h-9 bg-white rounded-full flex items-center justify-center shadow-md text-gray-500 hover:text-pink-500 transition-colors z-10">' +
+                '<i class="ri-heart-line text-[18px]"></i>' +
+                '</button>' +
+                '<h4 class="mt-3 font-medium flex items-center justify-start gap-2 text-[20px]">' +
                 card.title + ' <i class="ri-check-fill text-blue-500 text-2xl"></i>' +
                 '</h4>' +
+                '<p class="text-[#793CFB] text-[18px] font-bold mt-1">$' + card.price + '</p>' +
                 '</div>';
         }
     }
+}
+
+function addStaticToWishlist(btn) {
+    if (localStorage.getItem('isLoggedIn') !== 'true') {
+        window.location.href = 'signin.html';
+        return;
+    }
+
+    var article = btn.closest('article') || btn.closest('[data-card]');
+    var titleEl = article.querySelector('h1') || article.querySelector('h4');
+    var title = titleEl ? titleEl.textContent.replace(/[\u2713\u2714]|✓/g,'').trim() : '';
+    var img = article.querySelector('img') ? article.querySelector('img').src : '';
+    var price = '';
+    article.querySelectorAll('span').forEach(function(el) {
+        if (el.textContent.trim().startsWith('$')) price = el.textContent.replace('$', '').trim();
+    });
+    var locationEl = article.querySelector('p');
+    var location = locationEl ? locationEl.textContent.replace(/Added:.*/s, '').replace(/\s+/g,' ').trim() : '';
+    var size = '';
+    article.querySelectorAll('i').forEach(function(el) {
+        if (el.className.includes('ruler')) size = el.parentElement.textContent.trim();
+    });
+
+    var card = { title: title, img: img, price: price, location: location, size: size };
+
+    var wishlist = JSON.parse(localStorage.getItem('wishlist') || '[]');
+    var alreadyAdded = wishlist.some(function(w) { return w.title === card.title && w.img === card.img; });
+
+    if (alreadyAdded) {
+        showToast('Already in your Wishlist!', false);
+        return;
+    }
+
+    wishlist.push(card);
+    localStorage.setItem('wishlist', JSON.stringify(wishlist));
+    updateWishlistBadge();
+    showToast('Added to Wishlist!', true);
+}
+
+function addToWishlist(index) {
+    if (localStorage.getItem('isLoggedIn') !== 'true') {
+        window.location.href = 'signin.html';
+        return;
+    }
+
+    var cards = JSON.parse(localStorage.getItem('cards') || '[]');
+    var card = cards[index];
+    if (!card) return;
+
+    var wishlist = JSON.parse(localStorage.getItem('wishlist') || '[]');
+    var alreadyAdded = wishlist.some(function(w) { return w.title === card.title && w.img === card.img; });
+
+    if (alreadyAdded) {
+        showToast('Already in your Wishlist!', false);
+        return;
+    }
+
+    wishlist.push(card);
+    localStorage.setItem('wishlist', JSON.stringify(wishlist));
+    updateWishlistBadge();
+    showToast('Added to Wishlist!', true);
+}
+
+function updateWishlistBadge() {
+    var badge = document.getElementById('wishlistBadge');
+    if (!badge) return;
+    var wishlist = JSON.parse(localStorage.getItem('wishlist') || '[]');
+    if (wishlist.length > 0) {
+        badge.textContent = wishlist.length;
+        badge.classList.remove('hidden');
+        badge.classList.add('flex');
+    } else {
+        badge.classList.add('hidden');
+        badge.classList.remove('flex');
+    }
+}
+
+function showToast(msg, success) {
+    var existing = document.getElementById('wl-toast');
+    if (existing) existing.remove();
+
+    var toast = document.createElement('div');
+    toast.id = 'wl-toast';
+    toast.className = 'fixed bottom-6 right-6 z-[9999] flex items-center gap-2 px-5 py-3 rounded-xl shadow-xl text-white text-[15px] font-medium transition-all';
+    toast.style.background = success ? '#793CFB' : '#ef4444';
+    toast.innerHTML = (success ? '<i class="ri-heart-fill text-[18px]"></i>' : '<i class="ri-error-warning-line text-[18px]"></i>') + msg;
+    document.body.appendChild(toast);
+
+    setTimeout(function() { toast.style.opacity = '0'; }, 2200);
+    setTimeout(function() { toast.remove(); }, 2600);
 }
 
 function clearAllCards() {
@@ -120,6 +214,7 @@ document.addEventListener("DOMContentLoaded", function () {
         setTimeout(function () {
             loader.style.display = "none";
             renderCards();
+            updateWishlistBadge();
         }, 2000);
     }
 });
